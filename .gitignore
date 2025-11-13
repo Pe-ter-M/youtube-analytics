@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.*
+
+.venv/
+venv/
+
+# Database files
+*.db
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
